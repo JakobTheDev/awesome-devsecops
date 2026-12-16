@@ -235,14 +235,16 @@ Source control is not a secure place to store secrets such as credentials, API k
 - [CredScan](https://secdevtools.azurewebsites.net/helpcredscan.html) - _Microsoft_ - A credential scanning tool that can be run as a task in Azure DevOps pipelines.
 - [Detect Secrets](https://github.com/Yelp/detect-secrets) - _Yelp_ - An aptly named module for (surprise, surprise) detecting secrets within a code base.
 - [GitGuardian](https://www.gitguardian.com/) - _GitGuardian_ - A web-based solution that scans and monitors public and private git repositories for secrets.
-- [Gitleaks](https://github.com/zricethezav/gitleaks) - _Zachary Rice_ - Gitleaks is a SAST tool for detecting hardcoded secrets like passwords, api keys, and tokens in git repositories.
+- [Gitleaks](https://github.com/zricethezav/gitleaks) - _Zachary Rice_ - Gitleaks is a <img width="1826" height="543" alt="image" src="https://github.com/user-attachments/assets/ff547c17-cc82-4e9d-89cd-b3ae3710bb00" /><img width="1826" height="543" alt="image" src="https://github.com/user-attachments/assets/b97b3199-adf5-4aa3-a6be-31e3f9b53c4b" />
+ tool for detecting hardcoded secrets like passwords, api keys, and tokens in git repositories.
 - [git-secrets](https://github.com/awslabs/git-secrets) - _AWS Labs_ - Scans commits, commit messages and merges for secrets. Native support for AWS secret patterns, but can be configured to support other patterns.
 - [Nightfall](https://nightfall.ai/solutions/product/github) - _Nightfall_ - A web-based platform that monitors for sensitive data disclosure across several SDLC tools, including GitHub repositories.
 - [Repo-supervisor](https://github.com/auth0/repo-supervisor) - _Auth0_ - Secrets scanning tool that can run as a CLI, as a Docker container or in AWS Lambda.
 - [SpectralOps](https://spectralops.io) - _Spectral_ - Automated code security, secrets, tokens and sensitive data scanning.
 - [truffleHog](https://github.com/trufflesecurity/truffleHog) - _Truffle Security_ - Searches through git repositories for secrets, digging deep into commit history and branches.
 
-### Static Analysis
+### <img width="1907" height="383" alt="image" src="https://github.com/user-attachments/assets/4d42e0be-b0a0-4359-b2ef-893af9b650ea" /><img width="1907" height="383" alt="image" src="https://github.com/user-attachments/assets/d31c285d-d18d-4a38-9723-c01459cc8c69" />
+ Analysis
 
 Static Analysis Security Testing (SAST) tools scan software for vulnerabilities without executing the target software. Typically, static analysis will scan the source code for security flaws such as the use of unsafe functions, hard-coded secrets and configuration issues. SAST tools often come in the form of IDE plugins and CLIs that can be integrated into CI/CD pipelines.
 
@@ -306,6 +308,7 @@ Static Analysis Security Testing (SAST) tools scan software for vulnerabilities 
 #### Python
 
 - [Bandit](https://github.com/PyCQA/bandit) - _Python Code Quality Authority_ - Find common security vulnerabilities in Python code.
+- * [TimeCodeSecurity](https://github.com/kushigaur3103-svg/timecs-action) - Offline Python SAST and reachable SCA scanner with cross-file taint analysis.
 
 <!-- omit in toc -->
 #### Ruby
