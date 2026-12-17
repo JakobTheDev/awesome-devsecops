@@ -306,8 +306,7 @@ Static Analysis Security Testing (SAST) tools scan software for vulnerabilities 
 #### Python
 
 - [Bandit](https://github.com/PyCQA/bandit) - _Python Code Quality Authority_ - Find common security vulnerabilities in Python code.
-- * [TimeCodeSecurity](https://github.com/kushigaur3103-svg/timecs-action) - Offline Python SAST and reachable SCA scanner with cross-file taint analysis.
-
+- [TimeCodeSecurity](https://github.com/kushigaur3103-svg/timecs-action) - _Ayush Gaur_ - Offline Python SAST and reachable SCA scanner with cross-file taint analysis.
 <!-- omit in toc -->
 #### Ruby
 
